@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - PUP Lagoon Food Ordering</title>
+    
+    <!-- TAILWIND CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- LOCAL CSS -->
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+
+        <header class="top-header">
+        <a href="starter.html" class="back-button">
+            <i class="fas fa-arrow-left"></i>
+        </a>
+        <h1 class="header-title">Login</h1>
+    </header>
+
+    <div class="main-content">
+
+        <!-- 2. Info in Middle (Bluish) -->
+        <div class="info-box">
+            <div>
+                One login for all roles. System shows appropriate interface based on your account.
+                <br><br>
+                <strong>Demo accounts:</strong>
+                <ul style="margin: 5px 0 0 0; padding-left: 20px;">
+                    <li>* Customer: Customer@pup.edu.ph / Customer123</li>
+                    <li>* Vendor: vendor1@lagoon.com / vendor123</li>
+                    <li>* Admin: admin@pup.edu.ph / admin123</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 3. Form Inputs -->
+        <div class="form-group">
+            <div>
+                <label class="input-label">Email Address</label>
+                <input type="email" placeholder="Enter your email" class="custom-input">
+            </div>
+
+            <div>
+                <label class="input-label">Password</label>
+                <input type="password" placeholder="Enter your password" class="custom-input">
+            </div>
+            
+            <a href="#" class="forgot-pass-link">Forgot Password?</a>
+
+            <!-- 4. Red Login Button -->
+            <a href="dashboard.html" class="btn-login" style="display: block; text-align: center; text-decoration: none;">
+                Login
+            </a>
+        </div>
+
+        <!-- 5. Footer Text -->
+        <div class="footer-links">
+            Student without account? 
+            <a href="register.html" class="register-link">Register here</a>
+
+            <div class="vendor-text">
+                Vendors and Admin use fixed accounts provided by administration.
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
